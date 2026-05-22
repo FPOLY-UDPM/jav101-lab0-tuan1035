@@ -20,7 +20,7 @@ public class UrlInfoServlet extends HttpServlet {
         String pathInfo = req.getPathInfo();
         String method = req.getMethod();
 
-        resp.getWriter().println("<h2>Thông tin URL</h2>");
+        resp.getWriter().println("<h2>Thông tin URL</h3>");
         resp.getWriter().println("URL: " + url + "<br>");
         resp.getWriter().println("URI: " + uri + "<br>");
         resp.getWriter().println("QueryString: " + query + "<br>");
